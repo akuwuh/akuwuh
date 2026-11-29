@@ -31,6 +31,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           actor: ${{ github.repository_owner }}
           languages_output_mode: vector
+          languages_source: contributions
           languages_max_languages: "6"
           languages_excluded_languages: "HTML,CSS,JavaScript,Shell,Svelte,SCSS"
 
